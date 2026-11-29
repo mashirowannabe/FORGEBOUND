@@ -51,7 +51,7 @@ def authenticate(email, password):
             "full_name": profile["full_name"],
             "role": profile["role"],
         }
-    except Exception:
+    except Exception :
         return None
 
 
