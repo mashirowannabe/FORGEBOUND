@@ -12,11 +12,22 @@ def money(amount):
 
 
 def banner():
-    print("\n" + "=" * 62)
-    print("                         FORGEBOUND")
-    print("             METAL PRODUCTION & CUSTOM ORDER SYSTEM")
-    print("                         Version 0.1")
-    print("=" * 62)
+    print(r"""
+                                                                                                             
+  ▄▄▄▄▄▄▄    ▄▄▄▄      ▄▄▄▄▄▄    ▄   ▄▄▄▄   ▄▄▄▄▄▄▄    ▄▄▄      ▄▄▄▄      ▄▄▄  ▄▄    ▄▄     ▄▄▄   ▄▄▄▄▄▄   
+ █▀██▀▀▀   ▄█▀▀████▄  █▀██▀▀▀█▄  ▀██████▀  █▀██▀▀▀    ██▀▀█▄  ▄█▀▀████▄  █▀██  ██    ██▄   ██▀   █▀██▀▀██  
+   ██      ██    ██     ██▄▄▄█▀    ██   ▄    ██       ██ ▄█▀  ██    ██     ██  ██    ███▄  ██      ██   ██ 
+   ███▀    ██    ██     ██▀▀█▄     ██  ██    ████     ██▀▀█▄  ██    ██     ██  ██    ██ ▀█▄██      ██   ██ 
+ ▄ ██      ██    ██   ▄ ██  ██     ██  ██    ██     ▄ ██  ▄█  ██    ██     ██  ██    ██   ▀██    ▄ ██   ██ 
+ ▀██▀       ▀████▀    ▀██▀  ▀██▀   ▀█████    ▀█████ ▀██████▀   ▀████▀      ▀█████▄ ▀██▀    ██    ▀██▀███▀  
+                                   ▄   ██                                                                  
+                                   ▀████▀     
+
+                                   
+                                METAL PRODUCTION & CUSTOM ORDER SYSTEM
+                                            FORGEBOUND v0.1
+""")
+    print("  " + "-" * 105)
 def pause():
     input("\nTekan ENTER untuk melanjutkan...")
 
