@@ -52,9 +52,6 @@ def register():
     name = required_input("Nama lengkap : ")
     email = required_input("Email        : ")
     password = read_secret("Password     : ")
-    if len(password) < 8:
-        print("Password minimal 8 karakter.")
-        return
     confirmation = read_secret("Ulangi       : ")
     if password != confirmation:
         print("Konfirmasi password tidak cocok.")
@@ -158,10 +155,7 @@ def show_orders(rows, include_customer=False):
 
 def change_user_password(user):
     current = read_secret("Password saat ini: ")
-    new = read_secret("Password baru (min. 8 karakter): ")
-    if len(new) < 8:
-        print("[ERROR] Password minimal 8 karakter.")
-        return
+    new = read_secret("Password baru: ")
     confirmation = read_secret("Ulangi password baru: ")
     if new != confirmation:
         print("[ERROR] Konfirmasi password tidak cocok.")
